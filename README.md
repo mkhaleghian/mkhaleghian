@@ -1,8 +1,10 @@
 # Hi! I'm Mehdi Khaleghian
 # About Me
 
-Welcome to my GitHub profile! I am a Ph.D. candidate in Computer Science at the University of Tennessee at Chattanooga. Results-driven Data Scientist with expertise in machine learning, deep learning, and smart city technologies. Demonstrated success in developing high-impact ML models for electric vehicle infrastructure, health- care imaging, and transportation systems. Strong track record of converting complex data into actionable insights with 3+ years of hands-on experience in applied machine learning research
-
+Welcome to my GitHub profile!
+I hold a Ph.D. in Computer Science from the University of Tennessee at Chattanooga and currently serve as a Postdoctoral Researcher at UTC-CUIP, specializing in machine learning engineering, data science, and the application of AI in transportation systems.
+As a results-driven Data Scientist, I bring expertise in machine learning, deep learning, and smart city technologies. I have a proven track record of developing high-impact ML models for electric vehicle infrastructure, healthcare imaging, and intelligent transportation systems.
+With over 5 years of hands-on experience in applied machine learning research, I excel at transforming complex datasets into actionable insights that drive innovation and real-world solutions.
 
 
 ## Skills
