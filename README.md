@@ -10,7 +10,11 @@ I develop machine learning methods for transportation and energy systems, with a
 
 ## Research
 
+<details>
+<summary><b>Explore the research map</b></summary>
+
 ```mermaid
+%%{init: {"themeVariables": {"fontFamily": "Arial, sans-serif"}}}%%
 flowchart LR
     ML(["Machine learning"]) --> EV["Electric vehicles<br/>and energy"]
     ML --> TS["Traffic safety<br/>and mobility"]
@@ -24,6 +28,8 @@ flowchart LR
     MI --> G["Carcinoma detection<br/>in slide images"]
 ```
 
+</details>
+
 **Electric vehicles and energy**
 - **[TA-GNN](https://github.com/mkhaleghian/GNN):** graph neural network that forecasts demand at new EV charging stations with little or no history
 - Charging station placement and utilization prediction using embedding vectors
@@ -35,6 +41,7 @@ flowchart LR
 <summary><b>See the TA-GNN architecture</b></summary>
 
 ```mermaid
+%%{init: {"themeVariables": {"fontFamily": "Arial, sans-serif"}}}%%
 flowchart LR
     X["Station data"] --> S["Spatial pathway<br/>age-modulated graph attention"]
     X --> T["Temporal pathway<br/>GRU encoder"]
