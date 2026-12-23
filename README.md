@@ -16,7 +16,7 @@ I develop machine learning methods for transportation and energy systems, with a
 **Traffic safety and mobility**
 - Vehicle-to-pedestrian (V2P) communication for real-time pedestrian safety interventions (DOT project)
 - Road traffic accident severity prediction
-- **[Frazier Street Diet](https://github.com/mkhaleghian/Frazier_Street_Diet_Project):** study of new traffic patterns on Frazier Street in Chattanooga
+- **[Frazier Avenue Road Diet](https://github.com/mkhaleghian/Frazier_Street_Diet_Project):** study of new traffic patterns on Frazier Avenue in Chattanooga
 
 **Medical imaging**
 - CNN models that detect invasive ductal carcinoma in whole slide images (92% accuracy)
