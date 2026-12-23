@@ -19,7 +19,7 @@ flowchart LR
     ML(["Machine<br/>learning"]) --> EV["EVs and<br/>energy"]
     ML --> TS["Traffic safety<br/>and mobility"]
     ML --> MI["Medical imaging"]
-    EV --> A["TA-GNN demand<br/>forecasting"]
+    EV --> A["TA-GNN<br/>forecasting"]
     EV --> B["Charging station<br/>placement"]
     EV --> C["EV load<br/>identification"]
     TS --> D["V2P pedestrian<br/>safety"]
@@ -49,7 +49,7 @@ flowchart LR
     T --> G
     G --> P["Probability:<br/>any demand?"]
     G --> C["Count:<br/>how much?"]
-    P --> O["Expected<br/>demand"]
+    P --> O["Forecast"]
     C --> O
 ```
 
