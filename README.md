@@ -16,16 +16,16 @@ I develop machine learning methods for transportation and energy systems, with a
 ```mermaid
 %%{init: {"themeVariables": {"fontFamily": "Arial, sans-serif"}}}%%
 flowchart LR
-    ML(["Machine learning"]) --> EV["Electric vehicles<br/>and energy"]
+    ML(["Machine<br/>learning"]) --> EV["EVs and<br/>energy"]
     ML --> TS["Traffic safety<br/>and mobility"]
     ML --> MI["Medical imaging"]
-    EV --> A["TA-GNN: cold-start<br/>demand forecasting"]
+    EV --> A["TA-GNN demand<br/>forecasting"]
     EV --> B["Charging station<br/>placement"]
-    EV --> C["EV identification<br/>in load data"]
+    EV --> C["EV load<br/>identification"]
     TS --> D["V2P pedestrian<br/>safety"]
-    TS --> E["Accident severity<br/>prediction"]
+    TS --> E["Accident<br/>severity"]
     TS --> F["Frazier Avenue<br/>Road Diet"]
-    MI --> G["Carcinoma detection<br/>in slide images"]
+    MI --> G["Carcinoma<br/>detection"]
 ```
 
 </details>
@@ -43,13 +43,13 @@ flowchart LR
 ```mermaid
 %%{init: {"themeVariables": {"fontFamily": "Arial, sans-serif"}}}%%
 flowchart LR
-    X["Station data"] --> S["Spatial pathway<br/>age-modulated graph attention"]
-    X --> T["Temporal pathway<br/>GRU encoder"]
+    X["Station data"] --> S["Spatial path:<br/>age-modulated<br/>attention"]
+    X --> T["Temporal path:<br/>GRU encoder"]
     S --> G{"Age-gated<br/>fusion"}
     T --> G
-    G --> P["Probability head<br/>any demand?"]
-    G --> C["Count head<br/>how much?"]
-    P --> O["Expected demand"]
+    G --> P["Probability:<br/>any demand?"]
+    G --> C["Count:<br/>how much?"]
+    P --> O["Expected<br/>demand"]
     C --> O
 ```
 
