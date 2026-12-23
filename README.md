@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" width="100%" alt="Animated street grid with moving vehicles and charging stations">
+
 # Mehdi Khaleghian, Ph.D.
 
 **Postdoctoral Researcher, Center for Urban Informatics and Progress (CUIP), University of Tennessee at Chattanooga**
@@ -8,15 +10,66 @@ I develop machine learning methods for transportation and energy systems, with a
 
 ## Research
 
+```mermaid
+flowchart LR
+    ML(["Machine learning"]) --> EV["Electric vehicles<br/>and energy"]
+    ML --> TS["Traffic safety<br/>and mobility"]
+    ML --> MI["Medical imaging"]
+    EV --> A["TA-GNN: cold-start<br/>demand forecasting"]
+    EV --> B["Charging station<br/>placement"]
+    EV --> C["EV identification<br/>in load data"]
+    TS --> D["V2P pedestrian<br/>safety"]
+    TS --> E["Accident severity<br/>prediction"]
+    TS --> F["Frazier Avenue<br/>Road Diet"]
+    MI --> G["Carcinoma detection<br/>in slide images"]
+```
+
 **Electric vehicles and energy**
 - **[TA-GNN](https://github.com/mkhaleghian/GNN):** graph neural network that forecasts demand at new EV charging stations with little or no history
 - Charging station placement and utilization prediction using embedding vectors
 - EV identification in low-sampling, non-intrusive load monitoring data
 
+<a href="https://github.com/mkhaleghian/GNN"><img src="assets/ta-gnn.svg" width="100%" alt="Schematic of TA-GNN: a new charging station relies on neighboring stations first, then on its own history as it ages"></a>
+
+<details>
+<summary><b>See the TA-GNN architecture</b></summary>
+
+```mermaid
+flowchart LR
+    X["Station data"] --> S["Spatial pathway<br/>age-modulated graph attention"]
+    X --> T["Temporal pathway<br/>GRU encoder"]
+    S --> G{"Age-gated<br/>fusion"}
+    T --> G
+    G --> P["Probability head<br/>any demand?"]
+    G --> C["Count head<br/>how much?"]
+    P --> O["Expected demand"]
+    C --> O
+```
+
+</details>
+
 **Traffic safety and mobility**
 - Vehicle-to-pedestrian (V2P) communication for real-time pedestrian safety interventions (DOT project)
 - Road traffic accident severity prediction
 - **[Frazier Avenue Road Diet](https://github.com/mkhaleghian/Frazier_Street_Diet_Project):** study of new traffic patterns on Frazier Avenue in Chattanooga
+
+<img src="assets/v2p.svg" width="100%" alt="Schematic of a vehicle warning a pedestrian, stopping, and continuing after the crossing">
+
+<a href="https://github.com/mkhaleghian/Frazier_Street_Diet_Project"><img src="assets/road-diet.svg" width="100%" alt="Simulated traffic on Frazier Avenue under the current layout and the road diet"></a>
+
+<details>
+<summary><b>See the road diet simulation results</b></summary>
+
+PM scenario, 4,850 vehicles, one simulation run per layout:
+
+| Metric | Current | Road diet | Change |
+|---|---|---|---|
+| Mean queueing time (s) | 10.5 | 11.8 | +12% |
+| Mean queue length (m) | 6.9 | 10.3 | +50% |
+| Mean lane density (veh/km) | 5.6 | 7.6 | +36% |
+| Mean edge speed (m/s) | 9.5 | 8.9 | -7% |
+
+</details>
 
 **Medical imaging**
 - CNN models that detect invasive ductal carcinoma in whole slide images (92% accuracy)
