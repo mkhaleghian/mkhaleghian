@@ -59,6 +59,7 @@ flowchart LR
 - Vehicle-to-pedestrian (V2P) communication for real-time pedestrian safety interventions (DOT project)
 - Road traffic accident severity prediction
 - **[Frazier Avenue Road Diet](https://github.com/mkhaleghian/Frazier_Street_Diet_Project):** study of new traffic patterns on Frazier Avenue in Chattanooga
+- **[SUMO skill for Claude Code](https://github.com/mkhaleghian/scientific-agent-skills#what-i-added-sumo-traffic-simulation):** instructions and scripts that help AI agents build, run, and compare traffic simulations, added to my copy of K-Dense's Scientific Agent Skills
 
 <img src="assets/v2p.svg" width="100%" alt="Schematic of a vehicle warning a pedestrian, stopping, and continuing after the crossing">
 
